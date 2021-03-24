@@ -9,4 +9,4 @@ Esto es sólo una prueba:
 
 gracias
 
-volver al [Home](/wiki)
+volver al [Home](../wiki)
