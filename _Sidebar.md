@@ -1,8 +1,6 @@
-# este es el sidebar
+## Pages
 
-1. [Segunda hoja Wiki (absoluto)](https://github.com/EdoFro/hello-world/wiki/Segunda-hoja-Wiki)
-1. [Segunda hoja Wiki (relativo)](/EdoFro/hello-world/wiki/Segunda-hoja-Wiki)
-1. [Segunda hoja Wiki (relativo)](wiki/Segunda-hoja-Wiki)
-1. [Segunda hoja Wiki (relativo)](Segunda-hoja-Wiki)
-1. [Home](../wiki)
-1. [Home](Home)
+* [Home](Home)
+* [Segunda-hoja-Wiki](Segunda-hoja-Wiki)
+
+
