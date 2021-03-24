@@ -2,6 +2,8 @@ Welcome to the hello-world wiki!
 
 Estoy haciendo sólo una **prueba**
 
+ir a [Segunda hoja Wiki (relativo)](wiki/Segunda-hoja-Wiki)
+
 imagen con link relativo:
 
 NO se ve en preview pero **SI** al guardar cambio: `../raw/master/selectMenuGroup.png`
