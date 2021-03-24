@@ -4,11 +4,14 @@ Estoy haciendo sólo una **prueba**
 
 imagen con link relativo:
 
-![select menu group](../../raw/master/selectMenuGroup.png)
+(1)  ![select menu group](../../raw/master/selectMenuGroup.png)
 
-imagen con link relativo:
+(2)  ![select menu group](../../selectMenuGroup.png)
 
-![select menu group](../../selectMenuGroup.png)
+(3)  ![select menu group](../raw/master/selectMenuGroup.png)
+
+(4)  ![select menu group](../selectMenuGroup.png)
+
 
 
 imagen con link relativo:
